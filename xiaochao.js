@@ -13,8 +13,6 @@
 // @exclude      *://web.sanguosha.com/test*
 // @grant        none
 // @run-at       document-start
-// @updateURL    https://goka.top:8080/sgs/script.meta.js
-// @downloadURL  https://goka.top:8080/sgs/script.user.js
 // ==/UserScript==
 
 
